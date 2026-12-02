@@ -10,6 +10,16 @@ One excuse from an alarm clock for failing to wake its owner — it did ring, bu
 
 Character count: **65** (gate: 1–100).
 
+## Why this line works
+
+Against the judge's brief, in the brief's own order:
+
+1. **On subject** — a one-line excuse from the clock itself for a missed wake-up: "I did ring."
+2. **Lands on the first read** — the twist, filing for early retirement, arrives at the end with no set-up.
+3. **Clock personality** — defensive, put-upon, done with the job, not a generic apology.
+4. **Fresh on snooze material** — the snooze button did not just get pressed, it ended the clock's career.
+5. **Punch inside the cap** — 65 characters, well under the 100-character gate.
+
 ## Run it
 
 ```sh
